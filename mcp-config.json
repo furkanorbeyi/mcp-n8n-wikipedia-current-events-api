@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "apify-wikipedia-current-events-api": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@apify/actors-mcp-server",
+        "--actors",
+        "furkan_orbeyi/wikipedia-current-events-api"
+      ],
+      "env": {
+        "APIFY_TOKEN": "<YOUR_APIFY_API_TOKEN>"
+      }
+    }
+  }
+}
